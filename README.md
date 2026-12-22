@@ -1,10 +1,12 @@
-# Dagscherm op een Frameo-fotokader
+# Agendakader
 
-<img src="voorbeeld.svg" alt="Voorbeeld van het dagscherm rechtop in een fotokader" width="320" align="right">
+*Een rustig dagoverzicht op een Frameo-fotokader*
 
-Een rustig dagscherm voor iemand met geheugenproblemen, op een goedkoop Frameo-fotokader. Het scherm toont groot welke dag het is, wie er vandaag langskomt, de eerste afspraak van morgen en tot twee berichten onderaan. De familie vult een gedeelde Google-agenda vanop haar eigen gsm; het scherm werkt zichzelf bij.
+<img src="voorbeeld.svg" alt="Voorbeeld van het Agendakader rechtop in een fotokader" width="320" align="right">
 
-**[Bekijk het live voorbeeld](https://louis-haeck.github.io/dagscherm-frameo/)** (met voorbeeldgegevens; maak het venster smal om het rechtop te zien).
+Agendakader is een rustig scherm voor iemand met geheugenproblemen, op een goedkoop Frameo-fotokader. Het scherm toont groot welke dag het is, wie er vandaag langskomt, de eerste afspraak van morgen en tot twee berichten onderaan. De familie vult een gedeelde Google-agenda vanop haar eigen gsm; het scherm werkt zichzelf bij.
+
+**[Bekijk het live voorbeeld](https://louis-haeck.github.io/agendakader/)** (met voorbeeldgegevens; maak het venster smal om het rechtop te zien).
 
 **Zelf opzetten?** Je hebt een Frameo-kader, een Windows-pc, een Google-account en een gratis GitHub-account nodig, en een namiddag tijd. Geef de link naar deze pagina aan Claude en vraag: *"Help me dit stap voor stap op te zetten."*
 
@@ -57,12 +59,12 @@ Deze gids is bedoeld om aan Claude te geven. Claude, lees eerst de hele gids en 
 
 ## Stap 1: agenda en fotomap
 
-Maak een aparte agenda voor het dagscherm, zodat er niets uit je eigen agenda op het scherm komt.
+Maak een aparte agenda voor het Agendakader, zodat er niets uit je eigen agenda op het scherm komt.
 
 1. Open [Google Agenda](https://calendar.google.com) op een computer. Klik links naast **Andere agenda's** op **+** en kies **Nieuwe agenda maken**. Geef ze de naam van de persoon, bijvoorbeeld *Oma*.
 2. Open de instellingen van die agenda. Noteer bij **Agenda integreren** de **Agenda-ID** (eindigt op `@group.calendar.google.com`).
 3. Deel de agenda met de familie: bij **Delen met bepaalde personen** voeg je hun e-mailadres toe met **Wijzigingen aanbrengen in afspraken**. Ze zien de agenda dan ook in de Google Agenda-app op hun gsm.
-4. Maak in [Google Drive](https://drive.google.com) een map voor de foto's, bijvoorbeeld *Dagscherm foto's*. Het laatste stuk van het adres van de map (na `/folders/`) is de **map-ID**. Noteer die ook.
+4. Maak in [Google Drive](https://drive.google.com) een map voor de foto's, bijvoorbeeld *Agendakader foto's*. Het laatste stuk van het adres van de map (na `/folders/`) is de **map-ID**. Noteer die ook.
 5. Deel de map met de familie als **Bewerker**, zodat ze zelf een foto kunnen toevoegen.
 
 Een foto krijgt als bestandsnaam de naam zoals die in de agenda staat: `Jan.jpg` hoort bij *Jan komt langs*. Kies een foto van het gezicht, liefst kleiner dan 500 KB; foto's boven 1,5 MB worden overgeslagen.
@@ -71,7 +73,7 @@ Een foto krijgt als bestandsnaam de naam zoals die in de agenda staat: `Jan.jpg`
 
 Het script geeft de afspraken van vandaag en morgen door, plus de foto's van wie in een afspraak genoemd wordt. Het draait onder je Google-account en kan alleen lezen.
 
-1. Ga naar [script.google.com](https://script.google.com) en klik op **Nieuw project**. Geef het een naam, bijvoorbeeld *Dagscherm*.
+1. Ga naar [script.google.com](https://script.google.com) en klik op **Nieuw project**. Geef het een naam, bijvoorbeeld *Agendakader*.
 2. Open [`Code.gs`](Code.gs) in deze repository, klik rechtsboven op het kopieericoon en plak de code in het project, in plaats van de voorbeeldcode. Vul bovenaan de **Agenda-ID** en de **map-ID** uit stap 1 in.
 3. Klik links op het tandwiel (**Projectinstellingen**) en vink **Manifestbestand appsscript.json weergeven in editor** aan. Open `appsscript.json` in het project en vervang de inhoud door die van [`appsscript.json`](appsscript.json) uit deze repository.
 4. Kies bovenaan de functie **test** en klik op **Uitvoeren**. Google vraagt toestemming: klik **Rechten controleren**, kies je account, dan **Geavanceerd** en **Toestaan**. Onderaan verschijnen je afspraken van vandaag en morgen.
@@ -84,15 +86,15 @@ Wie het gegevensadres kent, ziet de afspraken en foto's van vandaag en morgen. D
 
 De webpagina bevat zelf geen gegevens. Ze haalt alles op bij het gegevensadres, dat je achteraan haar adres meegeeft. Daardoor mag de pagina zelf openbaar op GitHub staan.
 
-1. Meld je aan op GitHub en klik bovenaan deze pagina op de groene knop **Use this template → Create a new repository**. Noem ze `dagscherm`, kies **Public** en klik **Create repository**.
-2. Ga in je nieuwe repository naar **Settings → Pages**. Kies bij **Branch** `main` en `/ (root)` en klik **Save**. Na een minuut of twee staat je pagina online op `https://JOUWNAAM.github.io/dagscherm/`, met je eigen GitHub-naam.
+1. Meld je aan op GitHub en klik bovenaan deze pagina op de groene knop **Use this template → Create a new repository**. Noem ze `agendakader`, kies **Public** en klik **Create repository**.
+2. Ga in je nieuwe repository naar **Settings → Pages**. Kies bij **Branch** `main` en `/ (root)` en klik **Save**. Na een minuut of twee staat je pagina online op `https://JOUWNAAM.github.io/agendakader/`, met je eigen GitHub-naam.
 3. Stel het **adres van je scherm** samen en open het in een browser:
 
 ```text
-https://JOUWNAAM.github.io/dagscherm/?data=JOUW_GEGEVENSADRES
+https://JOUWNAAM.github.io/agendakader/?data=JOUW_GEGEVENSADRES
 ```
 
-Na een tiental seconden zie je het dagscherm met je eigen afspraken. Op een computer staat het liggend; maak het venster smal om te zien hoe het er rechtop uitziet. Het adres is lang: maak er met [tinyurl.com](https://tinyurl.com) een korte link van voor de familie, met het **volledige** adres erin.
+Na een tiental seconden zie je het scherm met je eigen afspraken. Op een computer staat het liggend; maak het venster smal om te zien hoe het er rechtop uitziet. Het adres is lang: maak er met [tinyurl.com](https://tinyurl.com) een korte link van voor de familie, met het **volledige** adres erin.
 
 ## Stap 4: het Frameo-kader ombouwen
 
@@ -122,7 +124,7 @@ De browsermotor van het kader moet recent genoeg zijn. Een getest kader met Andr
 5. Tik rechtsboven op **⋮ → Settings → Web Content → Home URL**. Tik in het veld en wis wat er staat. Laat de pc het adres van je scherm intypen:
 
    ```text
-   adb shell input text "https://JOUWNAAM.github.io/dagscherm/?data=JOUW_GEGEVENSADRES"
+   adb shell input text "https://JOUWNAAM.github.io/agendakader/?data=JOUW_GEGEVENSADRES"
    ```
 
 6. Zet bij **Appearance** de **Address Bar Mode** en de **Floating Toolbar Mode** op **Hidden**. Zet bij **Device** het scherm aan houden aan, als die optie er is.
@@ -133,7 +135,7 @@ Het kader heeft geen terugknop. Met `adb shell input keyevent KEYCODE_BACK` ga j
 
 1. Verberg Frameo: `adb shell pm uninstall -k --user 0 net.frameo.frame`. Je ziet `Success`. Doe dit pas als Webview Kiosk geïnstalleerd is, anders blijft het kader bij het opstarten op het Frameo-logo hangen.
 2. Kies het startscherm: `adb shell am start -a android.intent.action.MAIN -c android.intent.category.HOME`. Kies **Webview Kiosk** en tik op **Altijd**.
-3. Test: houd de aan/uit-knop ingedrukt en kies **Opnieuw opstarten**. Raak niets aan. Na een minuut moet het dagscherm verschijnen.
+3. Test: houd de aan/uit-knop ingedrukt en kies **Opnieuw opstarten**. Raak niets aan. Na een minuut moet het scherm met de agenda verschijnen.
 
 Frameo uitschakelen met `pm disable-user` lukt op dit soort kaders meestal niet (geen toestemming), daarom gebruik je `uninstall --user 0`. Frameo blijft op het kader staan, maar verborgen. Terugzetten kan normaal met `adb shell pm install-existing net.frameo.frame`; lukt dat niet, dan brengt een fabrieksreset Frameo terug. Fully Kiosk Browser werkt ook, maar wordt alleen met een betaalde licentie het startscherm.
 

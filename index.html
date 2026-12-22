@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dagscherm</title>
+<title>Agendakader</title>
 <style>
   /* ====== Kleuren en lettertype: pas hier aan ====== */
   :root {
@@ -140,7 +140,7 @@ const CONFIG = {
   MIDDAG: 12,
   AVOND: 18,
   NACHT: 22,          // van dit uur tot OCHTEND is het nachtscherm (als TOON_NACHTSCHERM aan staat)
-  TOON_NACHTSCHERM: false, // false = ook 's nachts gewoon het dagscherm tonen
+  TOON_NACHTSCHERM: false, // false = ook 's nachts gewoon het dagoverzicht tonen
 
   TOON_DAGDEEL: false, // "ochtend/middag/avond" onder de dag tonen
   TOON_DATUM: true,   // "4 december" klein onder de dag
@@ -228,8 +228,8 @@ function parse(list) {
                      .filter(e => e.title && !isNaN(e.start) && !isNaN(e.end));
 }
 
-function bewaar(json) { try { localStorage.setItem("dagscherm-data", JSON.stringify(json)); } catch (_) {} }
-function laadBewaard() { try { return JSON.parse(localStorage.getItem("dagscherm-data") || "null"); } catch (_) { return null; } }
+function bewaar(json) { try { localStorage.setItem("agendakader-data", JSON.stringify(json)); } catch (_) {} }
+function laadBewaard() { try { return JSON.parse(localStorage.getItem("agendakader-data") || "null"); } catch (_) { return null; } }
 
 function gebruik(json) {
   // Werkt met het nieuwe formaat {events, photos} en met een oude bewaarde lijst

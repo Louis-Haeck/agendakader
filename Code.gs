@@ -1,5 +1,5 @@
 /**
- * Dagscherm — agenda en foto's doorgeven aan de dagpagina
+ * Agendakader — agenda en foto's doorgeven aan de webpagina
  *
  * Geeft de afspraken van vandaag en morgen door, plus de foto's van personen
  * wier naam in een afspraak staat. Foto's staan in een Drive-map; de bestandsnaam
